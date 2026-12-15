@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Էջմիածին — Իմ քաղաքը</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="main-header">
+    <div class="container header-content">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">✦</span>
+            ԷՋՄԻԱԾԻՆ
+        </a>
+
+        <nav class="main-nav">
+            <a href="#home" data-i18n="home">Գլխավոր</a>
+            <a href="#about" data-i18n="about">Մեր քաղաքի մասին</a>
+            <a href="#fields" data-i18n="fields">Բաժիններ</a>
+            <a href="#authors" data-i18n="authors">Հեղինակներ</a>
+        </nav>
+
+        <select id="languageSelect" class="language-select">
+            <option value="hy">🇦🇲 Հայերեն</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="ru">🇷🇺 Русский</option>
+        </select>
+    </div>
+</header>
+
+<main>
+
+    <!-- ԳԼԽԱՎՈՐ ՄԱՍ -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-label">ԱՐՄԱՎԻՐԻ ՄԱՐԶ</span>
+
+            <h1 data-i18n="heroTitle">
+                Բարի գալուստ Էջմիածին
+            </h1>
+
+            <p data-i18n="heroText">
+                Քաղաք, որտեղ պատմությունը հանդիպում է ներկային։
+                Բացահայտենք մեր քաղաքի գեղեցկությունն ու
+                առանձնահատկությունները։
+            </p>
+
+            <a href="#fields" class="hero-button" data-i18n="explore">
+                Բացահայտել քաղաքը
+            </a>
+        </div>
+    </section>
+
+    <!-- ՔԱՂԱՔԻ ՄԱՍԻՆ -->
+    <section class="about-section container" id="about">
+        <div class="section-heading">
+            <span class="section-subtitle">ՄԵՐ ՔԱՂԱՔԸ</span>
+            <h2 data-i18n="aboutTitle">Էջմիածին քաղաքի մասին</h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=1000"
+                    alt="Հայկական պատմական ճարտարապետություն"
+                >
+            </div>
+
+            <div class="about-text">
+                <h3 data-i18n="aboutHeading">
+                    Պատմություն, մշակույթ և բնություն
+                </h3>
+
+                <p data-i18n="aboutDescription">
+                    Էջմիածինը Հայաստանի պատմական քաղաքներից է։
+                    Այն գտնվում է Արմավիրի մարզում և հայտնի է
+                    իր հարուստ պատմությամբ, մշակութային
+                    ժառանգությամբ և Մայր տաճարով։
+                </p>
+
+                <p data-i18n="aboutDescription2">
+                    Մեր նպատակն է ներկայացնել քաղաքի աշխարհագրական
+                    դիրքը, բնակչությունը, բուսական ու կենդանական
+                    աշխարհը, գյուղատնտեսությունը և մշակույթը։
+                </p>
+
+                <a href="field.html?field=geography"
+                   class="details-button"
+                   data-i18n="learnMore">
+                    Իմանալ ավելին
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7 ԲԱԺԻՆՆԵՐ -->
+    <section class="fields-section" id="fields">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-subtitle">ԲԱՑԱՀԱՅՏԻՐ</span>
+                <h2 data-i18n="fieldsTitle">Ուսումնասիրիր Էջմիածինը</h2>
+                <p data-i18n="fieldsDescription">
+                    Ընտրիր բաժինը և բացահայտիր քաղաքի տարբեր
+                    ոլորտները։
+                </p>
+            </div>
+
+            <div class="fields-grid">
+
+                <!-- 1. Աշխարհագրական դիրք -->
+                <article class="field-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
+                        alt="Բնապատկեր"
+                    >
+                    <div class="card-content">
+                        <span class="card-number">01</span>
+                        <h3 data-i18n="geographyTitle">Աշխարհագրական դիրք</h3>
+                        <p data-i18n="geographyDesc">
+                            Քաղաքի դիրքը, տարածքը և բնական պայմանները։
+                        </p>
+                        <a href="field.html?field=geography"
+                           class="details-button"
+                           data-i18n="openPage">Բացել էջը →</a>
+                    </div>
+                </article>
+
+                <!-- 2. Բնակչություն -->
+                <article class="field-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=900"
+                        alt="Մարդիկ քաղաքում"
+                    >
+                    <div class="card-content">
+                        <span class="card-number">02</span>
+                        <h3 data-i18n="populationTitle">Բնակչություն</h3>
+                        <p data-i18n="populationDesc">
+                            Քաղաքի բնակիչները և ժողովրդագրական տվյալները։
+                        </p>
+                        <a href="field.html?field=population"
+                           class="details-button"
+                           data-i18n="openPage">Բացել էջը →</a>
+                    </div>
+                </article>
+
+                <!-- 3. Բուսական աշխարհ -->
+                <article class="field-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900"
+                        alt="Անտառային բուսականություն"
+                    >
+                    <div class="card-content">
+                        <span class="card-number">03</span>
+                        <h3 data-i18n="floraTitle">Բուսական աշխարհ</h3>
+                        <p data-i18n="floraDesc">
+                            Տարածաշրջանի բույսերը և կանաչ տարածքները։
+                        </p>
+                        <a href="field.html?field=flora"
+                           class="details-button"
+                           data-i18n="openPage">Բացել էջը →</a>
+                    </div>
+                </article>
+
+                <!-- 4. Կենդանական աշխարհ -->
+                <article class="field-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=900"
+                        alt="Կենդանի"
+                    >
+                    <div class="card-content">
+                        <span class="card-number">04</span>
+                        <h3 data-i18n="faunaTitle">Կենդանական աշխարհ</h3>
+                        <p data-i18n="faunaDesc">
+                            Տարածաշրջանում հանդիպող կենդանիները և թռչունները։
+                        </p>
+                        <a href="field.html?field=fauna"
+                           class="details-button"
+                           data-i18n="openPage">Բացել էջը →</a>
+                    </div>
+                </article>
+
+                <!-- 5. Անասնապահություն -->
+                <article class="field-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1524024973431-2ad916746881?w=900"
+                        alt="Գյուղատնտեսական կենդանիներ"
+                    >
+                    <div class="card-content">
+                        <span class="card-number">05</span>
+                        <h3 data-i18n="livestockTitle">Անասնապահություն</h3>
+                        <p data-i18n="livestockDesc">
+                            Անասնապահությունը և դրա նշանակությունը։
+                        </p>
+                        <a href="field.html?field=livestock"
+                           class="details-button"
+                           data-i18n="openPage">Բացել էջը →</a>
+                    </div>
+                </article>
+
+                <!-- 6. Գյուղատնտեսություն -->
+                <article class="field-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900"
+                        alt="Գյուղատնտեսական դաշտ"
+                    >
+                    <div class="card-content">
+                        <span class="card-number">06</span>
+                        <h3 data-i18n="agricultureTitle">Գյուղատնտեսություն</h3>
+                        <p data-i18n="agricultureDesc">
+                            Հողագործությունը, մշակաբույսերը և այգեգործությունը։
+                        </p>
+                        <a href="field.html?field=agriculture"
+                           class="details-button"
+                           data-i18n="openPage">Բացել էջը →</a>
+                    </div>
+                </article>
+
+                <!-- 7. Մշակույթ և պատմություն -->
+                <article class="field-card">
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Etchmiadzin%20Cathedral.jpg"
+                        alt="Էջմիածնի Մայր տաճար"
+                    >
+                    <div class="card-content">
+                        <span class="card-number">07</span>
+                        <h3 data-i18n="cultureTitle">Մշակույթ և պատմություն</h3>
+                        <p data-i18n="cultureDesc">
+                            Քաղաքի պատմական և մշակութային ժառանգությունը։
+                        </p>
+                        <a href="field.html?field=culture"
+                           class="details-button"
+                           data-i18n="openPage">Բացել էջը →</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ՀԵՂԻՆԱԿՆԵՐ -->
+    <section class="authors-section container" id="authors">
+        <div class="section-heading">
+            <span class="section-subtitle">ՄԵՐ ԹԻՄԸ</span>
+            <h2 data-i18n="authorsTitle">Աշխատանքի հեղինակներ</h2>
+        </div>
+
+        <div class="authors-grid">
+            <div class="author-card">Նարինե Վարդանյան</div>
+            <div class="author-card">Մարի Խաչատրյան</div>
+            <div class="author-card">Մելանյա Ղազարյան</div>
+            <div class="author-card">Սևակ Միրզախանյան</div>
+            <div class="author-card">Լարա Շահբազյան</div>
+            <div class="author-card">Արման Մնացականյան</div>
+            <div class="author-card">Մհեր Ֆռնջյան</div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="main-footer">
+    <div class="container">
+        <h3>ԷՋՄԻԱԾԻՆ</h3>
+        <p data-i18n="footerText">
+            Մեր քաղաքի պատմությունը, բնությունն ու ապագան։
+        </p>
+        <p>© 2026 | Ստեղծված է սիրով</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

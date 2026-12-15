@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Էջմիածին | Ոլորտներ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="field.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">✦ ԷՋՄԻԱԾԻՆ</a>
+
+    <nav class="navigation">
+        <a href="index.html">Գլխավոր</a>
+        <a href="index.html#about">Քաղաքի մասին</a>
+        <a href="index.html#fields">Ոլորտներ</a>
+        <a href="index.html#authors">Հեղինակներ</a>
+    </nav>
+
+    <div class="language-box">
+        <button class="language-button" id="languageButton">🇦🇲 HY ▾</button>
+        <div class="language-menu" id="languageMenu">
+            <button data-lang="hy">🇦🇲 Հայերեն</button>
+            <button data-lang="en">🇬🇧 English</button>
+            <button data-lang="ru">🇷🇺 Русский</button>
+        </div>
+    </div>
+</header>
+
+<section class="field-hero" id="fieldHero">
+    <div class="field-hero-overlay"></div>
+    <div class="field-hero-content">
+        <span>ՎԱՂԱՐՇԱՊԱՏ • ԷՋՄԻԱԾԻՆ</span>
+        <h1 id="pageTitle">Ոլորտի անվանումը</h1>
+        <p id="pageSubtitle">Բացահայտենք մեր քաղաքը</p>
+    </div>
+</section>
+
+<main class="field-page">
+
+    <a href="index.html#fields" class="back-button">
+        ← Վերադառնալ գլխավոր էջ
+    </a>
+
+    <div class="field-layout">
+        <div class="field-main">
+            <span class="eyebrow">ԷՋՄԻԱԾԻՆ</span>
+            <h2 id="contentTitle"></h2>
+            <p id="contentText"></p>
+
+            <div class="field-highlights" id="highlights"></div>
+
+            <h2 id="extraTitle">Կարևոր տեղեկություններ</h2>
+            <p id="extraText"></p>
+        </div>
+
+        <aside class="field-sidebar">
+            <h3>Բացահայտիր նաև</h3>
+            <a href="field.html?field=geography">Աշխարհագրական դիրք</a>
+            <a href="field.html?field=population">Բնակչություն</a>
+            <a href="field.html?field=flora">Բուսական աշխարհ</a>
+            <a href="field.html?field=fauna">Կենդանական աշխարհ</a>
+            <a href="field.html?field=livestock">Անասնապահություն</a>
+            <a href="field.html?field=agriculture">Գյուղատնտեսություն</a>
+            <a href="field.html?field=culture">Մշակույթ և պատմություն</a>
+        </aside>
+    </div>
+
+    <div class="field-photo">
+        <img id="fieldImage" src="" alt="Էջմիածին">
+    </div>
+
+    <div class="field-bottom">
+        <a href="index.html#fields" class="hero-button">← Վերադառնալ ոլորտներին</a>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-logo">✦ ԷՋՄԻԱԾԻՆ</div>
+    <p>Մեր քաղաքը, մեր պատմությունը, մեր ապագան։</p>
+    <div class="footer-line"></div>
+    <p>© 2026 | Բոլոր իրավունքները պաշտպանված են։</p>
+</footer>
+
+<script src="field.js"></script>
+</body>
+</html>
